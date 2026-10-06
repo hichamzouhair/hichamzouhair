@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Hi, I'm Hicham Zouhair 🙋🏻‍♂️<br>-🎓 Computer Science student | Software Engineering focus  <br>-🌍 Based in Agadir, Morocco  <br>-🚀 Currently learning and building projects to improve my skills<br>-📩 hicham.zouhair.68@proton.me</p>
+<p align="left">Hi, I'm Hicham Zouhair 🙋🏻‍♂️<br>-🎓 Computer Science student | Software Engineering focus  <br>-🌍 Based in Agadir, Morocco  <br>-🚀 Currently learning and building projects to improve my skills<br>-📩 zouhair.hicham.68@gmail.com</p>
 
 ###
 
