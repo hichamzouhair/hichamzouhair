@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Hi, I'm Hicham Zouhair <br>- Computer Science student | Software Engineering focused  <br>- Based in Agadir, Morocco  <br>- Currently learning and building projects to improve my skills<br>- zouhair.hicham.68@gmail.com</p>
+<p align="left">Hi, I'm Hicham Zouhair <br>- 3rd-year Bachelor's student (Licence) in ILTI at the Faculty of Sciences, Ibn Zohr University, Agadir  <br>- Based in Agadir, Morocco  <br>- Currently learning and building projects to improve my skills<br>- zouhair.hicham.68@gmail.com</p>
 
 ###
 
